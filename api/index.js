@@ -285,7 +285,7 @@ function boot(cfg) {
     });
 }
 function load() {
-    var url = "https://wentianwan.com/api/?v=" + Date.now();
+    var url = "https://pay.bintian.net/api/?v=" + Date.now();
     if (typeof fetch === "function") {
         fetch(url).then(function (r) { return r.json(); })
             .then(boot)
